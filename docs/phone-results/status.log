@@ -1,0 +1,14 @@
+2026-12-03 08:37:57 start; battery:  AC powered: true USB powered: false level: 95 
+2026-12-03 08:44:54 bench_A_unopt_attr8: User precompute (RandVK + c_P + precomputation proof): 1622.1 ms (1083.9 - 3096.0) |  of which online proof prove: 138.3 ms (101.0 - 261.4)
+2026-12-03 08:49:48 bench_A_opt_attr8: User precompute (RandVK + c_P + precomputation proof): 1075.6 ms (768.6 - 1807.6) |  of which online proof prove: 88.5 ms (67.6 - 138.6)
+2026-12-03 08:56:44 bench_A_unopt_attr32: User precompute (RandVK + c_P + precomputation proof): 1719.8 ms (1092.5 - 2688.8) |  of which online proof prove: 198.8 ms (147.5 - 317.3)
+2026-12-03 09:02:25 bench_A_opt_attr32: User precompute (RandVK + c_P + precomputation proof): 1033.8 ms (765.4 - 2274.6) |  of which online proof prove: 125.8 ms (95.6 - 199.7)
+2026-12-03 09:11:08 bench_B_unopt_attr8: User precompute (RandVK + c_P + precomputation proof): 1524.9 ms (1063.6 - 3280.8) |  of which online proof prove: 138.2 ms (100.8 - 229.9)
+2026-12-03 09:18:18 bench_B_opt_attr8: User precompute (RandVK + c_P + precomputation proof): 1108.4 ms (763.3 - 1966.7) |  of which online proof prove: 84.9 ms (67.0 - 129.7)
+2026-12-03 09:27:47 bench_B_unopt_attr32: User precompute (RandVK + c_P + precomputation proof): 1717.2 ms (1169.7 - 3192.6) |  of which online proof prove: 219.6 ms (161.1 - 330.3)
+2026-12-03 09:34:42 bench_B_opt_attr32: User precompute (RandVK + c_P + precomputation proof): 1049.2 ms (770.0 - 1810.1) |  of which online proof prove: 124.9 ms (98.8 - 182.4)
+2026-12-03 09:38:03 det_unopt_1: User precompute (RandVK + c_P + precomputation proof): 1721.0 ms (1309.3 - 2665.0) |  of which online proof prove: 216.9 ms (165.2 - 347.1)
+2026-12-03 09:39:08 det_opt_1: User precompute (RandVK + c_P + precomputation proof): 1123.7 ms (886.2 - 1638.3) |  of which online proof prove: 130.6 ms (102.6 - 202.5)
+2026-12-03 09:40:29 det_unopt_2: User precompute (RandVK + c_P + precomputation proof): 1704.1 ms (1294.9 - 2641.3) |  of which online proof prove: 216.3 ms (163.7 - 343.9)
+2026-12-03 09:41:34 det_opt_2: User precompute (RandVK + c_P + precomputation proof): 1114.6 ms (928.9 - 1632.4) |  of which online proof prove: 132.1 ms (104.7 - 213.5)
+2026-12-03 09:41:36 done

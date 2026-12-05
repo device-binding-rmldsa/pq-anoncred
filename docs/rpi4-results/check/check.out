@@ -1,0 +1,12 @@
+OK   unopt test_device_binding attrs=8
+OK   unopt test_device_binding attrs=32
+OK   unopt test_offline_params
+OK   unopt test_com_P_identity
+OK   unopt golden
+OK   opt test_device_binding attrs=8
+OK   opt test_device_binding attrs=32
+OK   opt test_offline_params
+OK   opt test_com_P_identity
+OK   opt golden
+OK   golden unopt IDENTICAL to unopt
+OK   golden opt IDENTICAL to unopt

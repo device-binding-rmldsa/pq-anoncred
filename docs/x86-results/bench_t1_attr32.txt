@@ -1,0 +1,138 @@
+# 2026-11-25 18:14:05 load: 1.05 1.15 1.18  MHz: 4295 4090 4279 4270 4275 4124 4140 4275   AC: 1
+# config=t1 core=2 n=100 attrs=32 governor=performance no_turbo=0
+# 11th Gen Intel(R) Core(TM) i7-11850H @ 2.50GHz
+device-binding (this repository)
+b958e24 Update labrados submodule, add fixes
+warmup 1/1
+iteration 1/100
+iteration 2/100
+iteration 3/100
+iteration 4/100
+iteration 5/100
+iteration 6/100
+iteration 7/100
+iteration 8/100
+iteration 9/100
+iteration 10/100
+iteration 11/100
+iteration 12/100
+iteration 13/100
+iteration 14/100
+iteration 15/100
+iteration 16/100
+iteration 17/100
+iteration 18/100
+iteration 19/100
+iteration 20/100
+iteration 21/100
+iteration 22/100
+iteration 23/100
+iteration 24/100
+iteration 25/100
+iteration 26/100
+iteration 27/100
+iteration 28/100
+iteration 29/100
+iteration 30/100
+iteration 31/100
+iteration 32/100
+iteration 33/100
+iteration 34/100
+iteration 35/100
+iteration 36/100
+iteration 37/100
+iteration 38/100
+iteration 39/100
+iteration 40/100
+iteration 41/100
+iteration 42/100
+iteration 43/100
+iteration 44/100
+iteration 45/100
+iteration 46/100
+iteration 47/100
+iteration 48/100
+iteration 49/100
+iteration 50/100
+iteration 51/100
+iteration 52/100
+iteration 53/100
+iteration 54/100
+iteration 55/100
+iteration 56/100
+iteration 57/100
+iteration 58/100
+iteration 59/100
+iteration 60/100
+iteration 61/100
+iteration 62/100
+iteration 63/100
+iteration 64/100
+iteration 65/100
+iteration 66/100
+iteration 67/100
+iteration 68/100
+iteration 69/100
+iteration 70/100
+iteration 71/100
+iteration 72/100
+iteration 73/100
+iteration 74/100
+iteration 75/100
+iteration 76/100
+iteration 77/100
+iteration 78/100
+iteration 79/100
+iteration 80/100
+iteration 81/100
+iteration 82/100
+iteration 83/100
+iteration 84/100
+iteration 85/100
+iteration 86/100
+iteration 87/100
+iteration 88/100
+iteration 89/100
+iteration 90/100
+iteration 91/100
+iteration 92/100
+iteration 93/100
+iteration 94/100
+iteration 95/100
+iteration 96/100
+iteration 97/100
+iteration 98/100
+iteration 99/100
+iteration 100/100
+
+Timings over 100 iterations with 32 attributes, 3 disclosed at random positions (median in ms, p10-p90 range)
+
+Issue time:                                                           12.0 ms   (10.6 - 14.4)
+  of which user (request + attestation + check credential):            6.7 ms   (5.4 - 9.0)
+  of which issuer (check request + issue credential):                  5.2 ms   (5.1 - 5.4)
+
+User precompute (RandVK + c_P + precomputation proof):               546.1 ms   (415.3 - 852.2)
+  of which precomputation proof prove:                               538.0 ms   (407.3 - 844.0)
+
+Show time:                                                           415.4 ms   (381.6 - 448.3)
+  Online user (online proof + RandSK + sign):                         69.5 ms   (58.6 - 97.2)
+    of which online proof prove:                                      65.3 ms   (54.2 - 94.8)
+    of which device (RandSK + sign):                                   1.6 ms   (0.6 - 4.4)
+  Verifier (precomputation proof + online proof + sigma verify):     348.9 ms   (315.8 - 361.4)
+    of which precomputation proof verify:                            301.6 ms   (268.6 - 312.7)
+    of which online proof verify:                                     43.4 ms   (42.8 - 45.0)
+    of which signature verify:                                         0.1 ms   (0.1 - 0.2)
+
+Message sizes (max over the iterations; totals in KiB, their parts in bytes)
+
+Issuance (total):                                     10.5 KiB
+  of which request (attr, bvk):                       4704 B
+  of which attestation challenge (xi_I, rho_I):         96 B
+  of which attestation (sigma_I):                     3309 B
+  of which credential (tau, u1, u2):                  2626 B
+
+Presentation (total):                                107.6 KiB
+  of which precomputation (vk, aux, c_P):             6241 B
+  of which precomputation proof (pi_P):              74637 B
+  of which online part (pi_o, sigma):                29314 B
+# 2026-11-25 18:16:33 load: 1.00 1.08 1.15  MHz: 4327 4392 4326 4605 4500 4447 3966 4601   AC: 1

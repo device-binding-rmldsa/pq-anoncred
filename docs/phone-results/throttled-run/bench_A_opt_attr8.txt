@@ -1,0 +1,136 @@
+# 2026-12-01 10:03:21 tree=opt n=100 attrs=8 pin=7 detrand_seed=-
+device-binding (this repository)
+a605132 docs/AARCH64.md: no author name in the text
+warmup 1/1
+iteration 1/100
+iteration 2/100
+iteration 3/100
+iteration 4/100
+iteration 5/100
+iteration 6/100
+iteration 7/100
+iteration 8/100
+iteration 9/100
+iteration 10/100
+iteration 11/100
+iteration 12/100
+iteration 13/100
+iteration 14/100
+iteration 15/100
+iteration 16/100
+iteration 17/100
+iteration 18/100
+iteration 19/100
+iteration 20/100
+iteration 21/100
+iteration 22/100
+iteration 23/100
+iteration 24/100
+iteration 25/100
+iteration 26/100
+iteration 27/100
+iteration 28/100
+iteration 29/100
+iteration 30/100
+iteration 31/100
+iteration 32/100
+iteration 33/100
+iteration 34/100
+iteration 35/100
+iteration 36/100
+iteration 37/100
+iteration 38/100
+iteration 39/100
+iteration 40/100
+iteration 41/100
+iteration 42/100
+iteration 43/100
+iteration 44/100
+iteration 45/100
+iteration 46/100
+iteration 47/100
+iteration 48/100
+iteration 49/100
+iteration 50/100
+iteration 51/100
+iteration 52/100
+iteration 53/100
+iteration 54/100
+iteration 55/100
+iteration 56/100
+iteration 57/100
+iteration 58/100
+iteration 59/100
+iteration 60/100
+iteration 61/100
+iteration 62/100
+iteration 63/100
+iteration 64/100
+iteration 65/100
+iteration 66/100
+iteration 67/100
+iteration 68/100
+iteration 69/100
+iteration 70/100
+iteration 71/100
+iteration 72/100
+iteration 73/100
+iteration 74/100
+iteration 75/100
+iteration 76/100
+iteration 77/100
+iteration 78/100
+iteration 79/100
+iteration 80/100
+iteration 81/100
+iteration 82/100
+iteration 83/100
+iteration 84/100
+iteration 85/100
+iteration 86/100
+iteration 87/100
+iteration 88/100
+iteration 89/100
+iteration 90/100
+iteration 91/100
+iteration 92/100
+iteration 93/100
+iteration 94/100
+iteration 95/100
+iteration 96/100
+iteration 97/100
+iteration 98/100
+iteration 99/100
+iteration 100/100
+
+Timings over 100 iterations with 8 attributes, 3 disclosed at random positions (median in ms, p10-p90 range)
+
+Issue time:                                                           28.4 ms   (25.6 - 32.5)
+  of which user (request + attestation + check credential):           15.2 ms   (13.3 - 19.3)
+  of which issuer (check request + issue credential):                 12.4 ms   (12.2 - 14.1)
+
+User precompute (RandVK + c_P + precomputation proof):              1160.7 ms   (808.0 - 2134.6)
+  of which precomputation proof prove:                              1139.4 ms   (788.1 - 2114.3)
+
+Show time:                                                           661.8 ms   (621.2 - 795.4)
+  Online user (online proof + RandSK + sign):                         96.3 ms   (72.9 - 130.8)
+    of which online proof prove:                                      91.6 ms   (67.4 - 125.5)
+    of which device (RandSK + sign):                                   1.8 ms   (0.7 - 5.4)
+  Verifier (precomputation proof + online proof + sigma verify):     549.3 ms   (546.0 - 664.7)
+    of which precomputation proof verify:                            493.5 ms   (490.4 - 596.0)
+    of which online proof verify:                                     47.5 ms   (46.4 - 58.1)
+    of which signature verify:                                         0.2 ms   (0.2 - 0.2)
+
+Message sizes (max over the iterations; totals in KiB, their parts in bytes)
+
+Issuance (total):                                     10.3 KiB
+  of which request (attr, bvk):                       4512 B
+  of which attestation challenge (xi_I, rho_I):         96 B
+  of which attestation (sigma_I):                     3309 B
+  of which credential (tau, u1, u2):                  2630 B
+
+Presentation (total):                                103.6 KiB
+  of which precomputation (vk, aux, c_P):             6241 B
+  of which precomputation proof (pi_P):              74633 B
+  of which online part (pi_o, sigma):                25239 B
+# exit 0  2026-12-01 10:08:33

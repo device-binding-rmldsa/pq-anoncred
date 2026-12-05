@@ -1,0 +1,97 @@
+
+device binding (pi_P ties t'_D = 2^d t'_1 + t'_0 to the key committed in c_P)
+  [OK] perturbed aux = t'_0 (in range) rejected by the precomputation check
+  [OK] aux = t'_0 out of range rejected by the out of range check
+  [OK] vk of another device rejected by the precomputation check
+  [OK] (vk, aux) of another device rejected by the precomputation check
+  [OK] vk with another seed rejected by the global seed check
+  [OK] perturbed c_P rejected by the precomputation check
+  [OK] c_P with an extra polynomial rejected by the malformed c_P check
+  [OK] c_P with a missing polynomial rejected by the malformed c_P check
+  [OK] c_P in another ring rejected by the malformed c_P check
+  [OK] c_P not a vector rejected by the malformed c_P check
+  [OK] vk of the adversary with aux = t'_D - 2^d t'_1 rejected by the out of range check
+  [OK] another (vk, aux) with the same t'_D rejected by the not canonical check
+  [OK] aux range check accepts 2^(d-1) and rejects -2^(d-1)
+  [OK] honest presentation accepted, precomputation included
+
+single-use precomputation
+  [OK] second presentation from one precomputation refused
+  [OK] precomputation presents the attributes it was made for
+
+session ordering
+  [OK] presentation refused before a challenge is issued
+  [OK] replay of an accepted presentation refused: its challenge is consumed
+
+malformed issuance request
+  [OK] short attr rejected
+  [OK] long attr rejected
+  [OK] bvk with another seed rejected
+  [OK] t_D of the wrong length rejected
+  [OK] non-canonical t_D rejected
+
+issuance attestation
+  [OK] balanced decomposition: recomposes, digits in range, worst case attained
+  [OK] Encode: tD_dec has balanced digits within the norm bound and G*tD_dec gives back t_D
+  [OK] RandVK: 2^d t'_1 + t'_0 == t_D + A s'_1 + s'_2
+  [OK] signature over another nonce rejected
+  [OK] signature under another rho rejected
+  [OK] signature for another issuer (relay) rejected
+  [OK] credential refused before an issuance request is received
+  [OK] session consumed by a failed attestation, no retry
+  [OK] second credential from one issuance session refused
+  [OK] malformed encoding rejected (Credential invalid: malformed encoding.)
+  [OK] perturbed u2 (equation fails) rejected (Credential invalid: the credential equation does not hold.)
+  [OK] flipped bit of tau (equation fails) rejected (Credential invalid: the credential equation does not hold.)
+  [OK] credential for another device key rejected (Credential invalid: the credential equation does not hold.)
+  [OK] credential for other attributes rejected (Credential invalid: the credential equation does not hold.)
+  [OK] norm check independent of the representation of (u1, u2)
+  [OK] (u1, u2) = (target, 0) rejected by the norm check
+  [OK] non-binary tau rejected by the binary check
+  [OK] no precomputation without an accepted credential
+  [OK] honest credential accepted
+
+challenge freshness
+  [OK] presentation for a stale challenge rejected by the online proof check
+
+session binding of the online proof
+  [OK] online proof context binds the issuer
+  [OK] online proof context binds the verifier
+  [OK] online proof context binds c_P
+  [OK] online proof context binds t'_D
+  [OK] online proof context binds a disclosed attribute
+  [OK] online proof context binds the disclosure set
+  [OK] online proof context binds the nonce
+  [OK] online proof context independent of an undisclosed attribute
+  [OK] online proof context independent of the order of the disclosed indices
+  [OK] online proof context independent of the representation of c_P, t'_D
+  [OK] online proof verifies under its own session
+  [OK] online proof rejected under another nonce
+  [OK] online proof rejected under another verifier
+  [OK] online proof rejected under no session
+
+session binding of the presentation signature
+  [OK] SE message binds the verifier
+  [OK] SE message binds a disclosed attribute
+  [OK] SE message binds the disclosure set
+  [OK] SE message binds the nonce
+  [OK] SE message independent of the issuer
+  [OK] SE message independent of c_P
+  [OK] SE message independent of t'_D
+  [OK] SE message independent of an undisclosed attribute
+  [OK] SE message independent of the order of the disclosed indices
+  [OK] SE message independent of the representation of c_P, t'_D
+  [OK] presentation made for another verifier rejected by the online proof check
+  [OK] duplicate index in the disclosure rejected
+  [OK] out-of-range index in the disclosure rejected
+  [OK] pi_o not bytes rejected by the online proof is malformed check
+  [OK] truncated sigma rejected by the signature check
+  [OK] empty sigma rejected by the signature check
+  [OK] sigma with an extra byte rejected by the signature check
+  [OK] sigma not bytes rejected by the signature check
+  [OK] duplicate index in the disclosure refused by the user
+  [OK] out-of-range index in the disclosure refused by the user
+  [OK] negative index in the disclosure refused by the user
+  [OK] precomputation kept after the refused disclosures
+
+all tests passed

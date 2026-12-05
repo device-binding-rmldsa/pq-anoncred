@@ -1,0 +1,16 @@
+Licensing of c/dilithium-rerand/
+
+ref/dilithium_rerand.c, ref/dilithium_rerand.h, ref/test_rerand.c, and the
+Makefile:
+  Copyright 2026 Signal Messenger, LLC.
+  Licensed under AGPL-3.0-only (see LICENSE at the repository root).
+
+ref/randombytes.c, ref/randombytes.h:
+  Copyright (c) 2017 Daan Sprenkels. MIT License (text in ref/randombytes.c).
+
+All other files in ref/ are taken from PQClean's ML-DSA-65 "clean"
+implementation (https://github.com/PQClean/PQClean,
+crypto_sign/ml-dsa-65/clean), which is released into the public domain:
+  Public Domain (https://creativecommons.org/share-your-work/public-domain/cc0/)
+  For Keccak, the public-domain code from the sources and authors listed in
+  comments at the top of the respective files is used.

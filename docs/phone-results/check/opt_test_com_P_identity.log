@@ -1,0 +1,1 @@
+test_com_P_identity_and_offline_relation: OK  (6 trials, com_P == AM*m + APHI*phi exactly; the honest witness meets the claims of pi_P and A_P w + t_P = 0 mod OFFLINE_MOD, but not for a wrong t'_D)

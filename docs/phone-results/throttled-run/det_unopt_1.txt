@@ -1,0 +1,51 @@
+# 2026-12-01 11:23:58 tree=unopt n=15 attrs=32 pin=7 detrand_seed=11
+device-binding (this repository)
+6e1dfc8 Modifications to run on 64-bit ARM (aarch64)
+warmup 1/1
+iteration 1/15
+iteration 2/15
+iteration 3/15
+iteration 4/15
+iteration 5/15
+iteration 6/15
+iteration 7/15
+iteration 8/15
+iteration 9/15
+iteration 10/15
+iteration 11/15
+iteration 12/15
+iteration 13/15
+iteration 14/15
+iteration 15/15
+
+Timings over 15 iterations with 32 attributes, 3 disclosed at random positions (median in ms, p10-p90 range)
+
+Issue time:                                                           34.5 ms   (32.7 - 39.2)
+  of which user (request + attestation + check credential):           18.5 ms   (16.8 - 21.3)
+  of which issuer (check request + issue credential):                 16.1 ms   (15.8 - 17.9)
+
+User precompute (RandVK + c_P + precomputation proof):              1785.7 ms   (1290.0 - 2789.8)
+  of which precomputation proof prove:                              1763.4 ms   (1267.2 - 2764.4)
+
+Show time:                                                          1021.3 ms   (964.9 - 1262.6)
+  Online user (online proof + RandSK + sign):                        219.3 ms   (172.7 - 372.2)
+    of which online proof prove:                                     214.1 ms   (167.0 - 365.4)
+    of which device (RandSK + sign):                                   1.8 ms   (0.9 - 4.7)
+  Verifier (precomputation proof + online proof + sigma verify):     790.8 ms   (787.0 - 914.3)
+    of which precomputation proof verify:                            675.1 ms   (672.6 - 778.5)
+    of which online proof verify:                                    104.5 ms   (103.3 - 124.7)
+    of which signature verify:                                         0.2 ms   (0.2 - 0.2)
+
+Message sizes (max over the iterations; totals in KiB, their parts in bytes)
+
+Issuance (total):                                     10.5 KiB
+  of which request (attr, bvk):                       4704 B
+  of which attestation challenge (xi_I, rho_I):         96 B
+  of which attestation (sigma_I):                     3309 B
+  of which credential (tau, u1, u2):                  2627 B
+
+Presentation (total):                                107.5 KiB
+  of which precomputation (vk, aux, c_P):             6241 B
+  of which precomputation proof (pi_P):              74614 B
+  of which online part (pi_o, sigma):                29305 B
+# exit 0  2026-12-01 11:25:05
